@@ -1,0 +1,11 @@
+services:
+  grimmory-mcp:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: grimmory-mcp
+    stdin_open: true
+    environment:
+      GRIMMORY_URL: ${GRIMMORY_URL:-}
+      GRIMMORY_EMAIL: ${GRIMMORY_EMAIL:-}
+      GRIMMORY_PASSWORD: ${GRIMMORY_PASSWORD:-}
